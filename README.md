@@ -4,7 +4,18 @@ Startskabelon til React-projekter med TypeScript, styled-components, React Route
 
 ## Kom i gang
 
-1. Kopiér projektet:
+1. Kopiér projektet på en af to måder:
+
+   **Use this template** (opretter et nyt repo på GitHub):
+   1. Klik **Use this template** → **Create a new repository** på repoets forside.
+   2. Giv det nye repo et navn og klik **Create repository**.
+   3. Klon det nye repo:
+      ```
+      git clone https://github.com/both-both/<nyt-repo>.git
+      cd <nyt-repo>
+      ```
+
+   **degit** (henter kun filerne lokalt, uden git-historik):
    ```
    npx degit both-both/Boilerplate-React mit-projekt
    cd mit-projekt
