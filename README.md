@@ -6,7 +6,7 @@ Startskabelon til React-projekter med TypeScript, styled-components, React Route
 
 1. Kopiér projektet:
    ```
-   npx degit <github-bruger>/boilerplate-react mit-projekt
+   npx degit both-both/Boilerplate-React mit-projekt
    cd mit-projekt
    ```
 2. Installér pakker:
